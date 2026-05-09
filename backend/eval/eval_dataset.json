@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the main topic of the uploaded document?",
+    "ground_truth": "Replace this with the expected answer from your sample document.",
+    "user_id": "demo"
+  },
+  {
+    "question": "List three important points from the document.",
+    "ground_truth": "Replace this with three expected points from your sample document.",
+    "user_id": "demo"
+  },
+  {
+    "question": "Who or what is the document primarily about?",
+    "ground_truth": "Replace this with the expected entity or subject.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What problem does the document describe?",
+    "ground_truth": "Replace this with the expected problem statement.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What solution or recommendation does the document provide?",
+    "ground_truth": "Replace this with the expected recommendation.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What are the key definitions in the document?",
+    "ground_truth": "Replace this with expected definitions.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What evidence does the document provide for its claims?",
+    "ground_truth": "Replace this with expected evidence.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What are the important dates, numbers, or metrics mentioned?",
+    "ground_truth": "Replace this with expected dates, numbers, or metrics.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What are the limitations mentioned in the document?",
+    "ground_truth": "Replace this with expected limitations.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What are the next steps recommended by the document?",
+    "ground_truth": "Replace this with expected next steps.",
+    "user_id": "demo"
+  },
+  {
+    "question": "Summarize the document in five sentences.",
+    "ground_truth": "Replace this with a five-sentence gold summary.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What section best answers the central question?",
+    "ground_truth": "Replace this with the expected section or page reference.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What assumptions does the document make?",
+    "ground_truth": "Replace this with expected assumptions.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What are the risks or caveats?",
+    "ground_truth": "Replace this with expected risks or caveats.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What examples are included?",
+    "ground_truth": "Replace this with expected examples.",
+    "user_id": "demo"
+  },
+  {
+    "question": "Compare the first and second major points in the document.",
+    "ground_truth": "Replace this with expected comparison.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What does the document say about implementation?",
+    "ground_truth": "Replace this with expected implementation details.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What does the document say about evaluation or success criteria?",
+    "ground_truth": "Replace this with expected evaluation details.",
+    "user_id": "demo"
+  },
+  {
+    "question": "Which details should be cited when answering this topic?",
+    "ground_truth": "Replace this with expected citation-worthy details.",
+    "user_id": "demo"
+  },
+  {
+    "question": "What is not answered by the uploaded document?",
+    "ground_truth": "Replace this with expected missing information.",
+    "user_id": "demo"
+  }
+]
